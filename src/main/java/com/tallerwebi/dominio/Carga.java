@@ -52,19 +52,19 @@ public class Carga{
         this.tipoCombustible = tipoCombustible;
     }
 
-    public Double getPrecioPorLitro() {
+    public Double getPrecioPagado() {
         return precioPagado;
     }
 
-    public void setPrecioPorLitro(Double precioPorLitro) {
-        this.precioPagado = precioPorLitro;
+    public void setPrecioPagado(Double precioPagado) {
+        this.precioPagado = precioPagado;
     }
 
-    public LocalDateTime getFechaHora() {
+    public LocalDateTime getFechaYHora() {
         return fechaYHora;
     }
 
-    public void setFechaHora(LocalDateTime fechaHora) {
-        this.fechaYHora = fechaHora;
+    public void setFechaYHora(LocalDateTime fechaYHora) {
+        this.fechaYHora = fechaYHora;
     }
 }
